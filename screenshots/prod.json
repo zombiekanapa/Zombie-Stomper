@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "ZOMBIE-STOMPER",
+      "hasCanvas": true,
+      "bodyTextLen": 466,
+      "bodyTextHash": "9ab27f647350ebd46d1028db94037f93b9b3dd9cd0ee628ab7d26f10ec4de937",
+      "bodyTextPrefix": "HARDCORE KICK MACHINE ZOMBIE-STOMPER 1990s dome-style kick: fast",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/prod.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "ZOMBIE-STOMPER",
+      "hasCanvas": true,
+      "bodyTextLen": 466,
+      "bodyTextHash": "9ab27f647350ebd46d1028db94037f93b9b3dd9cd0ee628ab7d26f10ec4de937",
+      "bodyTextPrefix": "HARDCORE KICK MACHINE ZOMBIE-STOMPER 1990s dome-style kick: fast",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/prod-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/prod.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
